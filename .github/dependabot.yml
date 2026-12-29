@@ -1,0 +1,22 @@
+# Security fixes can open immediately. The seven-day wait applies to routine releases.
+version: 2
+updates:
+  - package-ecosystem: "npm"
+    directory: "/skills/remotion-shorts/template"
+    schedule:
+      interval: "weekly"
+      day: "tuesday"
+    cooldown:
+      default-days: 7
+    open-pull-requests-limit: 3
+    groups:
+      npm-security:
+        applies-to: "security-updates"
+        patterns: ["*"]
+        update-types: ["minor", "patch"]
+      npm-routine:
+        patterns: ["*"]
+        update-types: ["minor", "patch"]
+      npm-major:
+        patterns: ["*"]
+        update-types: ["major"]
