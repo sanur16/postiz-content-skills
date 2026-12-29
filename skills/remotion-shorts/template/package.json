@@ -17,7 +17,7 @@
     "zod": "4.3.6"
   },
   "devDependencies": {
-    "@remotion/eslint-config-flat": "4.0.463",
+    "@remotion/eslint-config-flat": "4.0.552",
     "@types/react": "19.2.7",
     "@types/web": "0.0.166",
     "ajv": "^8.20.0",
